@@ -9,7 +9,7 @@
 *Entre code, données et gestion — je construis mon chemin, un projet à
 la fois.* ♡
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&pause=1200&color=8E5BB5&center=true&vCenter=true&width=600&lines=Développement+web+%26+programmation;Data+%26+Business+Intelligence;Finance+%26+gestion;Curieuse%2C+créative+et+en+apprentissage+continu)](https://git.io/typing-svg)
+<img src="terminal.svg" width="90%" alt="Développement web, Data et BI, finance et gestion"/>
 
 </div>
 
@@ -127,25 +127,23 @@ Mon parcours associe informatique, analyse de données, mathématiques et gestio
 
 ---
 
-## 🗺️ Mes projets en préparation
-
-| Projet | En quelques mots | Statut |
-|---|---|:-:|
-| [**DataVision**](https://github.com/Sokhna-Astou/datavision) | Analyse décisionnelle des ventes | 🚧 En préparation |
-| [**FinSight**](https://github.com/Sokhna-Astou/finsight) | Analyse financière des PME | 🚧 En préparation |
-| [**CashFlow**](https://github.com/Sokhna-Astou/cashflow) | Prévision de trésorerie | 🚧 En préparation |
-| [**DemandAI**](https://github.com/Sokhna-Astou/demandai) | Prévision de la demande | 🚧 En préparation |
-| [**StockPilot**](https://github.com/Sokhna-Astou/stockpilot) | Gestion des stocks | 🚧 En préparation |
-
----
-
-## 📊 Mes statistiques GitHub
+## 🗺️ Mes quêtes en préparation
 
 <div align="center">
 
+<img src="quetes.svg" width="100%" alt="Journal de quêtes de mes projets"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Sokhna-Astou&show_icons=true&hide_border=true&title_color=8E5BB5&icon_color=B565B0&text_color=F6E6FA&bg_color=2A1A47&rank_icon=github" alt="Statistiques GitHub"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sokhna-Astou&layout=compact&hide_border=true&title_color=8E5BB5&text_color=F6E6FA&bg_color=2A1A47" alt="Langages les plus utilisés"/>
+▶ [DataVision](https://github.com/Sokhna-Astou/datavision) · [FinSight](https://github.com/Sokhna-Astou/finsight) · [CashFlow](https://github.com/Sokhna-Astou/cashflow) · [DemandAI](https://github.com/Sokhna-Astou/demandai) · [StockPilot](https://github.com/Sokhna-Astou/stockpilot)
+
+</div>
+
+---
+
+## 🐍 Mes contributions
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Sokhna-Astou/Sokhna-Astou/output/snake.svg" width="100%" alt="Un serpent parcourt mon calendrier de contributions"/>
 
 </div>
 
