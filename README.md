@@ -1,28 +1,31 @@
 <div align="center">
-# ୨୧ Bonjour, moi c'est Sokhna Astou !
+
+<img src="banniere.svg" width="100%" alt="Bureau en pixel art : Player 1, Sokhna"/>
+
+# 🎮 Bonjour, moi c'est Sokhna Astou !
 
 ### Étudiante en informatique et en Gestion · M1 MIAGE · Université Gaston Berger
 
-*Entre code, données et gestion --- je construis mon chemin, un projet à
+*Entre code, données et gestion — je construis mon chemin, un projet à
 la fois.* ♡
 
-[![Typing
-SVG](https://readme-typing-svg.demolab.com?font=Playfair+Display&size=20&pause=1200&color=A76C80&center=true&vCenter=true&width=600&lines=Développement+web+%26+programmation;Data+%26+Business+Intelligence;Finance+%26+gestion;Curieuse%2C+créative+et+en+apprentissage+continu)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&pause=1200&color=8E5BB5&center=true&vCenter=true&width=600&lines=Développement+web+%26+programmation;Data+%26+Business+Intelligence;Finance+%26+gestion;Curieuse%2C+créative+et+en+apprentissage+continu)](https://git.io/typing-svg)
+
 </div>
 
 ------------------------------------------------------------------------
 
-## ୨୧ À propos de moi
+## 👾 À propos de moi
 
 Hello ! Je suis une étudiante en **Master 1 MIAGE** à l'**Université
-Gaston Berger (UGB)**, au Sénégal-Saint Louis.
+Gaston Berger (UGB)**, à Saint-Louis, au Sénégal.
 
 J'aime explorer les liens entre l'informatique, les données et la
 gestion. Je m'intéresse particulièrement à la création d'applications
 utiles, à l'analyse de données et aux solutions numériques qui répondent
 à de vrais besoins.
 
--   🎀 **Actuellement :** M1 MIAGE --- UGB
+-   🎮 **Actuellement :** M1 MIAGE — UGB
 -   💻 **Mes domaines d'intérêt :** développement web, finance &
     gestion, Data / Business Intelligence et intelligence artificielle
 -   🌱 **Mon état d'esprit :** apprendre, pratiquer, expérimenter et
@@ -32,7 +35,7 @@ utiles, à l'analyse de données et aux solutions numériques qui répondent
 
 ------------------------------------------------------------------------
 
-## ♡ Technologies & outils
+## 🕹️ Technologies & outils
 
 *Les technologies et logiciels que j'ai rencontrés et utilisés dans mon
 parcours universitaire et mes projets.*
@@ -40,128 +43,119 @@ parcours universitaire et mes projets.*
 ### Programmation & développement
 
 <p>
-<img src="https://img.shields.io/badge/C-A8B7C8?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
-<img src="https://img.shields.io/badge/C++-A8B7C8?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
-<img src="https://img.shields.io/badge/Java-B77B83?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-<img src="https://img.shields.io/badge/HTML5-C98F78?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-<img src="https://img.shields.io/badge/CSS3-C5A0B8?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
-<img src="https://img.shields.io/badge/JavaScript-D5B66F?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/C-7A6FB8?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
+<img src="https://img.shields.io/badge/C++-7A6FB8?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
+<img src="https://img.shields.io/badge/Java-B565B0?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
+<img src="https://img.shields.io/badge/HTML5-D4649A?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+<img src="https://img.shields.io/badge/CSS3-A672C4?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+<img src="https://img.shields.io/badge/JavaScript-C9639F?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript"/>
 </p>
+
 ### Bases de données & modélisation
 
 <p>
-<img src="https://img.shields.io/badge/PostgreSQL-829BB5?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-<img src="https://img.shields.io/badge/MySQL-7D9EAD?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-<img src="https://img.shields.io/badge/Oracle_SQL%2FPLSQL-BB7777?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle SQL et PL/SQL"/>
-<img src="https://img.shields.io/badge/Microsoft_Access-9A829F?style=for-the-badge&logo=microsoftaccess&logoColor=white" alt="Microsoft Access"/>
-<img src="https://img.shields.io/badge/PowerDesigner-9A829F?style=for-the-badge&logoColor=white" alt="PowerDesigner"/>
+<img src="https://img.shields.io/badge/PostgreSQL-5E7FC4?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/MySQL-4FA89B?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+<img src="https://img.shields.io/badge/Oracle_SQL%2FPLSQL-C8649F?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle SQL et PL/SQL"/>
+<img src="https://img.shields.io/badge/Microsoft_Access-8A55A8?style=for-the-badge&logo=microsoftaccess&logoColor=white" alt="Microsoft Access"/>
+<img src="https://img.shields.io/badge/PowerDesigner-8A55A8?style=for-the-badge&logoColor=white" alt="PowerDesigner"/>
 </p>
+
 ### Data & analyse
 
 <p>
-<img src="https://img.shields.io/badge/R-829BB5?style=for-the-badge&logo=r&logoColor=white" alt="R"/>
-<img src="https://img.shields.io/badge/RStudio-829BB5?style=for-the-badge&logo=rstudio&logoColor=white" alt="RStudio"/>
-<img src="https://img.shields.io/badge/Scilab-8E9C86?style=for-the-badge&logoColor=white" alt="Scilab"/>
+<img src="https://img.shields.io/badge/R-5E7FC4?style=for-the-badge&logo=r&logoColor=white" alt="R"/>
+<img src="https://img.shields.io/badge/RStudio-5E7FC4?style=for-the-badge&logo=rstudio&logoColor=white" alt="RStudio"/>
+<img src="https://img.shields.io/badge/Scilab-4FA89B?style=for-the-badge&logoColor=white" alt="Scilab"/>
 </p>
+
 ### Outils & création
 
 <p>
-<img src="https://img.shields.io/badge/Git-BB806D?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-<img src="https://img.shields.io/badge/Figma-B77B83?style=for-the-badge&logo=figma&logoColor=white" alt="Figma"/>
-<img src="https://img.shields.io/badge/Canva-9B8AB5?style=for-the-badge&logo=canva&logoColor=white" alt="Canva"/>
+<img src="https://img.shields.io/badge/Git-D4649A?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+<img src="https://img.shields.io/badge/Figma-B565B0?style=for-the-badge&logo=figma&logoColor=white" alt="Figma"/>
+<img src="https://img.shields.io/badge/Canva-7A6FB8?style=for-the-badge&logo=canva&logoColor=white" alt="Canva"/>
 </p>
 
 ---
 
-## ୨୧ Academic Background 
+## 👾 Mon parcours académique
 
-My academic journey combines computer science, data analysis, mathematics and management.
+Mon parcours associe informatique, analyse de données, mathématiques et gestion.
 
-### 💻 Computer Science & Development
+### 💻 Informatique & développement
 
-- Web Development — HTML, CSS & JavaScript
-- Software Engineering
-- Object-Oriented Programming — C++
-- Object-Oriented Programming II — Java
-- Information Systems — PowerDesigner
-- Database Administration — Oracle APEX
-- Networks & Systems — Linux and Ubuntu fundamentals
+- Développement web — HTML, CSS et JavaScript
+- Génie logiciel
+- Programmation orientée objet — C++
+- Programmation orientée objet II — Java
+- Systèmes d'information — PowerDesigner
+- Administration de bases de données — Oracle APEX
+- Réseaux et systèmes — bases de Linux et Ubuntu
 
-### 📊 Data, Mathematics & Decision Science
+### 📊 Données, mathématiques & aide à la décision
 
-- Data Analysis — R
-- Inferential Statistics
-- Numerical Methods I & II — Scilab
-- Operations Research
+- Analyse de données — R
+- Statistique inférentielle
+- Méthodes numériques I et II — Scilab
+- Recherche opérationnelle
 
-### 💼 Finance, Management & Business
+### 💼 Finance, gestion & entreprise
 
-- Financial Analysis
-- Financial Management
-- Industrial Economics
-- Production Management — ABC Method & Excel
-- Project Management
-- Human Resource Management
+- Analyse financière
+- Gestion financière
+- Économie industrielle
+- Gestion de production — méthode ABC et Excel
+- Gestion de projet
+- Gestion des ressources humaines
 
-### ⚖️ Other Courses
+### ⚖️ Autres matières
 
-- Labor Law
-- English
+- Droit du travail
+- Anglais
 
 ---
 
-------------------------------------------------------------------------
+## ⭐ Ce qui m'intéresse
 
-## ✿ Ce qui m'intéresse
+| Domaine | Ce que j'aimerais explorer |
+|---|---|
+| **Développement web** | Concevoir des interfaces et des applications web fonctionnelles |
+| **Finance & gestion** | Mettre l'informatique au service de l'analyse et de la décision |
+| **Data / BI** | Transformer des données en informations utiles |
+| **Intelligence artificielle** | Découvrir l'IA et ses applications concrètes |
 
-  -----------------------------------------------------------------------
-                             Ce que j'aimerais explorer
-  ----------------------------------- -----------------------------------
-  **Développement web**               Concevoir des interfaces et des
-                                      applications web fonctionnelles
+---
 
-  **Finance & gestion**               Mettre l'informatique au service de
-                                      l'analyse et de la prise de
-                                      décision
+## 🗺️ Mes projets en préparation
 
-  **Data / BI**                       Transformer des données en
-                                      informations utiles
+| Projet | En quelques mots | Statut |
+|---|---|:-:|
+| [**DataVision**](https://github.com/Sokhna-Astou/datavision) | Analyse décisionnelle des ventes | 🚧 En préparation |
+| [**FinSight**](https://github.com/Sokhna-Astou/finsight) | Analyse financière des PME | 🚧 En préparation |
+| [**CashFlow**](https://github.com/Sokhna-Astou/cashflow) | Prévision de trésorerie | 🚧 En préparation |
+| [**DemandAI**](https://github.com/Sokhna-Astou/demandai) | Prévision de la demande | 🚧 En préparation |
+| [**StockPilot**](https://github.com/Sokhna-Astou/stockpilot) | Gestion des stocks | 🚧 En préparation |
 
-  **Intelligence artificielle**       Découvrir les possibilités de l'IA
-                                      et ses applications concrètes
-  -----------------------------------------------------------------------
+---
 
-------------------------------------------------------------------------
-
-## 🎀 Quelques projets
-
-Je construis progressivement mon portfolio autour de projets
-universitaires et personnels. Voici quelques espaces que tu peux
-retrouver sur mon GitHub :
-
--   **Applications web** --- interfaces et fonctionnalités développées
-    au fil de ma pratique.
--   **Projets de bases de données** --- conception, requêtes SQL et
-    manipulation de données.
--   **Data & statistiques** --- travaux d'analyse et d'exploration de
-    données.
-
-
-------------------------------------------------------------------------
-
-## ♡ Mes statistiques GitHub
+## 📊 Mes statistiques GitHub
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Sokhna-Astou&show_icons=true&hide_border=true&title_color=A76C80&icon_color=B77B83&text_color=6F6268&bg_color=FFF9F7&rank_icon=github" alt="Statistiques GitHub"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sokhna-Astou&layout=compact&hide_border=true&title_color=A76C80&text_color=6F6268&bg_color=FFF9F7" alt="Langages les plus utilisés"/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Sokhna-Astou&show_icons=true&hide_border=true&title_color=8E5BB5&icon_color=B565B0&text_color=F6E6FA&bg_color=2A1A47&rank_icon=github" alt="Statistiques GitHub"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sokhna-Astou&layout=compact&hide_border=true&title_color=8E5BB5&text_color=F6E6FA&bg_color=2A1A47" alt="Langages les plus utilisés"/>
+
 </div>
 
 ------------------------------------------------------------------------
 
 <div align="center">
-### Merci d'être passée par ici ! ♡
+
+### GAME SAVED 💾 Merci pour la visite !
 
 *Un peu de curiosité, beaucoup d'apprentissage et une touche de
 créativité.*
+
 </div>
