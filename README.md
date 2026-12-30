@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="banniere.svg" width="100%" alt="Bureau en pixel art : Player 1, Sokhna"/>
@@ -6,39 +7,30 @@
 
 ### Étudiante en informatique et en Gestion · M1 MIAGE · Université Gaston Berger
 
-*Entre code, données et gestion — je construis mon chemin, un projet à
-la fois.* ♡
+*Entre code, données et gestion — je construis mon chemin, un projet à la fois.* ♡
 
 <img src="terminal.svg" width="90%" alt="Développement web, Data et BI, finance et gestion"/>
 
 </div>
 
-------------------------------------------------------------------------
+---
 
 ## 👾 À propos de moi
 
-Hello ! Je suis une étudiante en **Master 1 MIAGE** à l'**Université
-Gaston Berger (UGB)**, à Saint-Louis, au Sénégal.
+Hello ! Je suis une étudiante en **Master 1 MIAGE** à l'**Université Gaston Berger (UGB)**, à Saint-Louis, au Sénégal.
 
-J'aime explorer les liens entre l'informatique, les données et la
-gestion. Je m'intéresse particulièrement à la création d'applications
-utiles, à l'analyse de données et aux solutions numériques qui répondent
-à de vrais besoins.
+J'aime explorer les liens entre l'informatique, les données et la gestion. Je m'intéresse particulièrement à la création d'applications utiles, à l'analyse de données et aux solutions numériques qui répondent à de vrais besoins.
 
--   🎮 **Actuellement :** M1 MIAGE — UGB
--   💻 **Mes domaines d'intérêt :** développement web, finance &
-    gestion, Data / Business Intelligence et intelligence artificielle
--   🌱 **Mon état d'esprit :** apprendre, pratiquer, expérimenter et
-    progresser à travers des projets concrets
--   ✨ **Objectif :** développer mes compétences et trouver une
-    opportunité de stage enrichissante
+- 🎮 **Actuellement :** M1 MIAGE — UGB
+- 💻 **Mes domaines d'intérêt :** développement web, finance & gestion, Data / Business Intelligence et intelligence artificielle
+- 🌱 **Mon état d'esprit :** apprendre, pratiquer, expérimenter et progresser à travers des projets concrets
+- ✨ **Objectif :** développer mes compétences et trouver une opportunité de stage enrichissante
 
-------------------------------------------------------------------------
+---
 
 ## 🕹️ Technologies & outils
 
-*Les technologies et logiciels que j'ai rencontrés et utilisés dans mon
-parcours universitaire et mes projets.*
+*Les technologies et logiciels que j'ai rencontrés et utilisés dans mon parcours universitaire et mes projets.*
 
 ### Programmation & développement
 
@@ -79,40 +71,11 @@ parcours universitaire et mes projets.*
 
 ---
 
-## 👾 Mon parcours académique
+## 🎓 Mon parcours
 
-Mon parcours associe informatique, analyse de données, mathématiques et gestion.
+Étudiante en **Master 1 MIAGE** à l'Université Gaston Berger (UGB), je suis une formation qui associe informatique, gestion et aide à la décision.
 
-### 💻 Informatique & développement
-
-- Développement web — HTML, CSS et JavaScript
-- Génie logiciel
-- Programmation orientée objet — C++
-- Programmation orientée objet II — Java
-- Systèmes d'information — PowerDesigner
-- Administration de bases de données — Oracle APEX
-- Réseaux et systèmes — bases de Linux et Ubuntu
-
-### 📊 Données, mathématiques & aide à la décision
-
-- Analyse de données — R
-- Statistique inférentielle
-- Méthodes numériques I et II — Scilab
-- Recherche opérationnelle
-
-### 💼 Finance, gestion & entreprise
-
-- Analyse financière
-- Gestion financière
-- Économie industrielle
-- Gestion de production — méthode ABC et Excel
-- Gestion de projet
-- Gestion des ressources humaines
-
-### ⚖️ Autres matières
-
-- Droit du travail
-- Anglais
+Ce parcours me permet d'aborder des problématiques à la fois techniques et organisationnelles, de la conception de systèmes d'information à l'analyse de données, en passant par la gestion d'entreprise.
 
 ---
 
@@ -147,13 +110,12 @@ Mon parcours associe informatique, analyse de données, mathématiques et gestio
 
 </div>
 
-------------------------------------------------------------------------
+---
 
 <div align="center">
 
 ### GAME SAVED 💾 Merci pour la visite !
 
-*Un peu de curiosité, beaucoup d'apprentissage et une touche de
-créativité.*
+*Un peu de curiosité, beaucoup d'apprentissage et une touche de créativité.*
 
 </div>
